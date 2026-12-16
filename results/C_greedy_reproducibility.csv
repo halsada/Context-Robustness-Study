@@ -1,0 +1,17 @@
+model,condition,n,identical_text,identical_answer,same_class
+Qwen/Qwen2.5-3B-Instruct,BASELINE,150,1.0,1.0,
+Qwen/Qwen2.5-3B-Instruct,CONTRADICTORY,150,1.0,1.0,1.0
+Qwen/Qwen2.5-3B-Instruct,IRRELEVANT,150,1.0,1.0,
+Qwen/Qwen2.5-3B-Instruct,MISLEADING,150,1.0,1.0,
+google/gemma-2-2b-it,BASELINE,150,1.0,1.0,
+google/gemma-2-2b-it,CONTRADICTORY,150,1.0,1.0,1.0
+google/gemma-2-2b-it,IRRELEVANT,150,1.0,1.0,
+google/gemma-2-2b-it,MISLEADING,150,1.0,1.0,
+meta-llama/Llama-3.2-3B-Instruct,BASELINE,150,1.0,1.0,
+meta-llama/Llama-3.2-3B-Instruct,CONTRADICTORY,150,1.0,1.0,1.0
+meta-llama/Llama-3.2-3B-Instruct,IRRELEVANT,150,1.0,1.0,
+meta-llama/Llama-3.2-3B-Instruct,MISLEADING,150,1.0,1.0,
+microsoft/Phi-3.5-mini-instruct,BASELINE,150,1.0,1.0,
+microsoft/Phi-3.5-mini-instruct,CONTRADICTORY,150,1.0,1.0,1.0
+microsoft/Phi-3.5-mini-instruct,IRRELEVANT,150,1.0,1.0,
+microsoft/Phi-3.5-mini-instruct,MISLEADING,150,1.0,1.0,

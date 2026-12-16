@@ -1,0 +1,18 @@
+# QC5003 context robustness study
+#
+# GPU:     NVIDIA GeForce RTX 5070 Ti, 16 GB (PyTorch reports 17.07 GB), peak use about 10 GB
+# CUDA:    12.8 (the PyTorch build). The NVIDIA driver version was not recorded.
+# Python:  3.11.18
+# System:  Windows, Jupyter Notebook
+#
+# Install with:  pip install -r requirements.txt
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+transformers==5.24.1
+accelerate==1.16.0
+huggingface_hub==2.5.0
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
